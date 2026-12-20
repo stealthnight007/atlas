@@ -62,7 +62,7 @@ to fight back, and open-ended enough to keep asking harder questions.
 
 | 5 nodes | 2 architectures | 1 control plane |
 |:---:|:---:|:---:|
-| **4 compute workers** | **14 completed milestones** | **1 retired legacy cluster** |
+| **4 compute workers** | **16 completed milestones** | **1 retired legacy cluster** |
 
 <!--
 VISUAL PLACEMENT 3 — SANITIZED CURRENT ARCHITECTURE
@@ -240,6 +240,7 @@ its first platform milestone now proven.
 |---|---|
 | [014 — Durable Storage and Recovery](docs/milestones/014-durable-storage-and-recovery.md) | Add an explicit two-replica application storage tier, prove persistence across rescheduling, and validate its honest one-node failure boundary. |
 | [015 — Atlas Can See Itself](docs/milestones/015-atlas-can-see-itself.md) | Add secure resource metrics, a focused Ground Control dashboard, alerts, and an OpenTelemetry entry path; then observe a real workload replacement and durable recovery. |
+| [016 — Foundational Platform Closeout](docs/milestones/016-foundational-platform-closeout.md) | Close the infrastructure-building era with private application access, bounded lifecycle recovery, and a deliberate transition to hands-on use. |
 
 | Direction | The question |
 |---|---|
@@ -313,6 +314,7 @@ failures, and technical evidence behind the story:
 - [Architecture decisions](docs/decisions/) — why the design changed
 - [Atlas Prime migration journal](docs/journal/atlas-prime-migration-era.md) — the full migration-era narrative
 - [Sanitized migration-era diagrams](docs/architecture/migration-era-diagrams.md) — how the architecture evolved
+- [Foundational platform closeout](docs/architecture/foundational-closeout.md) — the current role-level architecture, technology inventory, and frozen roadmap
 - [v1 migration-era release notes](docs/releases/v1-atlas-prime-era.md) — the close of the first major era
 - [Publication boundary and security policy](SECURITY.md) — what is deliberately kept private
 
