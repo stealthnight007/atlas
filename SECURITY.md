@@ -74,6 +74,11 @@ review for the current main branch:
 ```text
 docs/milestones/014-durable-storage-and-recovery.md
 docs/milestones/015-atlas-can-see-itself.md
+docs/milestones/016-foundational-platform-closeout.md
+docs/architecture/foundational-closeout.md
+scripts/check_publication.py
+tests/test_publication.py
+.github/workflows/publication-safety.yml
 ```
 
 ## History and reporting
